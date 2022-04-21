@@ -3,7 +3,7 @@
 - User Guide
    - [Usage](https://github.com/alibaba/code-data-share-for-python/wiki/Usage)
       - [Basic Usage](https://github.com/alibaba/code-data-share-for-python/wiki/Usage#basic-usage)
-      - Advanced
+      - [Advanced Usage](https://github.com/alibaba/code-data-share-for-python/wiki/Usage#advenced-usage)
    - Limitations
 - Developer Guide
    - [Design & Implementation](https://github.com/alibaba/code-data-share-for-python/wiki/Principle)
